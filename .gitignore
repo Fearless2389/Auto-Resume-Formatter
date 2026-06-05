@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# uv
+uv.lock
+
+# Local env
+.env
+.env.local
+
+# Storage (file uploads + generated outputs)
+backend/storage/employees/*
+backend/storage/templates/*
+backend/storage/generated/*
+backend/storage/batches/*
+!backend/storage/**/.gitkeep
+
+# Node
+node_modules/
+dist/
+.vite/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

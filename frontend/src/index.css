@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: oklch(98% 0.01 280);
+  --color-brand-100: oklch(95% 0.04 280);
+  --color-brand-500: oklch(60% 0.2 280);
+  --color-brand-600: oklch(53% 0.21 280);
+  --color-brand-700: oklch(46% 0.2 280);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+}
+
+/* Subtle focus ring used by every interactive element. */
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
